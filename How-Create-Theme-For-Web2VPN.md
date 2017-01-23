@@ -12,3 +12,7 @@ In the config.php
 * these placeholders with other text, use the $themeReplace array.
 *  e.g.
 * <!--[tag_name]--> will be replaced with the value of $themeReplace['tag_name']
+
+Example, En My Config.Php I put 
+`$themeReplace['mycustomvariable_text_up_form'] = "My Custom Text Of Form";`
+Now In The Main.Php, Can Use <!--[mycustomvariable_text_up_form]--> And will be replaced "My Custom Text Of Form"
